@@ -33,12 +33,18 @@ int main(){
 	
 	Solution obj;
 	
-	vector<int> nums = {4,6,3,8};
-	int target = 11;
+	vector<int> nums = {5,2,7,3};
+	int target = 9 ;
 	
 	vector<int> result = obj.twoSum(nums, target);
-	
-	cout << result[0] << " " << result[1];
+	if (!result.empty())
+	{
+		cout << result[0] << " " << result[1];
+	}
+	else
+	{
+		cout << "No Solution Found!!";
+	}
 	
 	return 0;
 	
