@@ -10,4 +10,7 @@ int maxProfit(vector<int>& prices)
 	int maxProfit = 0;
 	
 	for(int i = 1; i < prices.size(); i++) /*when the first element is used for initialization, start iteration from the second element.*/
+		int profit  =  prices[i] - minPrice;
+		maxProfit = max(maxProfit, profit);
+		minProfit = min(minPrice, prices[i])
 }
